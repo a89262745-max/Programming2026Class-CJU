@@ -1,6 +1,10 @@
 #include <stdio.h>
-#include <stdlib.h>
-#include <time.h>
+#include <stdlib.h> // rand(), srand(), RAND_MAX 사용을 위한 표준 라이브러리
+#include <time.h>   // time() 함수를 이용한 난수 시드 설정
+
+// Practice_11_18 
+
+
 
 // 배열의 크기 및 난수 생성 범위
 #define ARRAY_SIZE       10
@@ -19,7 +23,6 @@
 // 프로그램 종료 상태
 #define EXIT_SUCCESS 0
 #define EXIT_FAILURE 1
-
 
 
 // 두 배열 요소의 값을 교환하는 함수
@@ -145,3 +148,16 @@ int main(void)
 
     return EXIT_SUCCESS;
 }
+
+/*
+ * Practice_11_18 실습 당시 코드 사용.
+ * 
+ * 2_상수와 데이터 출력_변수와 데이터 입력연산자
+ *  p.14, pp.66-67, pp.70-72, pp.76-78
+ *
+ * 3_4_5_선택문_반복문_함수
+ *  pp.48-49
+ *
+ * 6_배열_포인터_배열과 포인터와 함수
+ *  p.7, p.13, p.32, pp.40-41, pp.47-50, pp.57-60
+*/
